@@ -56,6 +56,8 @@ Your website must display all of these sections (in any design you like):
 ## Folder Structure
 Set up your project like this:
 
+```cmd
+
 / (project root)
 │ index.html
 │ styles.css
@@ -68,6 +70,8 @@ Set up your project like this:
 ├─ logos/…
 ├─ icons/…
 └─ projects/…
+
+```
 
 - `index.html` → your main webpage  
 - `styles.css` → your CSS styling  
@@ -135,8 +139,8 @@ Later, JavaScript will fill each section with the correct data from JSON.
 3. Responsive layout
  - Your website must look good on mobile (phone), tablet, and desktop.
 4. Semantic HTML
- - Use correct elements (<header>, <main>, <section>, <footer>).
- - Do not put everything in <div> tags only.
+ - Use correct elements `(<header>, <main>, <section>, <footer>)`.
+ - Do not put everything in `<div>` tags only.
 5. Accessibility
  - All images must have alt text from the JSON file.
  - Links must have clear text.
